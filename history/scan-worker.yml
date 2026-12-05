@@ -1,7 +1,7 @@
 url: https://scan.ndsg-check.ch/health
-status: down
-code: 530
-responseTime: 34
-lastUpdated: 2026-12-05T09:23:42.269Z
+status: up
+code: 200
+responseTime: 367
+lastUpdated: 2026-12-05T18:14:26.860Z
 startTime: 2026-05-05T14:50:10.674Z
 generator: Upptime <https://github.com/upptime/upptime>
