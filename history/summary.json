@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 239,
     "timeDay": 151,
-    "timeWeek": 243,
+    "timeWeek": 251,
     "timeMonth": 288,
     "timeYear": 239,
     "dailyMinutesDown": {}
@@ -40,16 +40,16 @@
     "url": "https://scan.ndsg-check.ch/health",
     "icon": "https://icons.duckduckgo.com/ip3/scan.ndsg-check.ch.ico",
     "slug": "scan-worker",
-    "status": "down",
-    "uptime": "98.78%",
-    "uptimeDay": "22.02%",
-    "uptimeWeek": "83.59%",
-    "uptimeMonth": "96.22%",
-    "uptimeYear": "98.78%",
+    "status": "up",
+    "uptime": "98.67%",
+    "uptimeDay": "0.01%",
+    "uptimeWeek": "80.11%",
+    "uptimeMonth": "95.42%",
+    "uptimeYear": "98.67%",
     "time": 606,
-    "timeDay": 51,
-    "timeWeek": 433,
-    "timeMonth": 625,
+    "timeDay": 347,
+    "timeWeek": 437,
+    "timeMonth": 626,
     "timeYear": 606,
     "dailyMinutesDown": {
       "2026-05-30": 89,
@@ -58,7 +58,7 @@
       "2026-10-29": 530,
       "2026-10-28": 1007,
       "2026-12-05": 531,
-      "2026-12-08": 540,
+      "2026-12-08": 892,
       "2026-12-07": 583
     }
   }
